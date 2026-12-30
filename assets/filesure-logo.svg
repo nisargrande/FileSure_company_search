@@ -1,0 +1,19 @@
+<svg width="210" height="44" viewBox="0 0 210 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FILESURE Logo">
+  <!-- Geometric purple F/grid mark inspired by filesure.in -->
+  <rect x="4" y="6" width="8" height="32" rx="2" fill="#9242BD" />
+  <rect x="15" y="6" width="22" height="7.5" rx="2" fill="#9242BD" />
+  <rect x="15" y="17.5" width="13.5" height="7.5" rx="2" fill="#9242BD" />
+  <rect x="30.5" y="17.5" width="6.5" height="7.5" rx="1.6" fill="#C48EE3" />
+  <rect x="15" y="29" width="7.5" height="9" rx="1.6" fill="#C48EE3" />
+  <text
+    x="48"
+    y="31"
+    fill="#9242BD"
+    font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="26"
+    font-weight="800"
+    letter-spacing="-0.6"
+  >
+    FILESURE
+  </text>
+</svg>

@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="./assets/filesure-logo.svg" alt="FILESURE Logo" width="210" />
+</p>
+
 # FileSure — MCA Company & Master Data Search
 
 A fast, typo-tolerant corporate registry search interface built for Chartered Accountants (CAs), corporate lawyers, and business owners across a dataset of **600 Indian company records**.
@@ -27,6 +31,8 @@ Designed as a production-ready search page for **filesure.in**: instant client-s
 ```text
 FileSure_company_search/
 ├── ai-chats/                 # Place your unedited .md AI chat exports here
+├── assets/
+│   └── filesure-logo.svg     # Purple FILESURE brand logo for documentation
 ├── data/
 │   └── companies.csv         # Raw 600-company MCA dataset
 ├── scripts/
@@ -45,7 +51,7 @@ FileSure_company_search/
 │   ├── lib/
 │   │   ├── format.ts               # Indian numbering (Cr/L), dates, CIN parser
 │   │   ├── search.ts               # Normalization, Damerau-Levenshtein, phonetic & ranking engine
-│   │   ├── search.test.ts          # 15 automated Vitest unit & edge-case tests
+│   │   ├── search.test.ts          # 16 automated Vitest unit & edge-case tests
 │   │   └── types.ts                # TypeScript interfaces
 │   ├── App.tsx                     # Main search page, filters, pagination & empty states
 │   ├── index.css                   # Tailwind CSS v4 configuration
